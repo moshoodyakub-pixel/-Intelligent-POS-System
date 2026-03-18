@@ -10,6 +10,7 @@ pytest
 httpx==0.25.0
 passlib
 python-jose[cryptography]
+numpy
 pandas
 statsmodels
 bcrypt
